@@ -1,0 +1,1157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Yashraj - Computer Science Student, AI & ML Enthusiast, and Developer at GLA University, Mathura. Microsoft Azure Certified (AZ-900).">
+  <meta name="keywords" content="Yashraj, Portfolio, AI, Machine Learning, DSA, Web Development, GLA University, AZ-900, Computer Science">
+  <meta name="author" content="Yashraj">
+  <title>Yashraj | CS Student • AI & ML Enthusiast • Developer</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- Canvas Confetti -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-mode">
+  <!-- Interactive Canvas Background -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- Ambient Glow Effects -->
+  <div class="ambient-glow glow-1"></div>
+  <div class="ambient-glow glow-2"></div>
+  <div class="ambient-glow glow-3"></div>
+
+  <!-- Custom Cursor Glow -->
+  <div id="cursor-dot"></div>
+  <div id="cursor-ring"></div>
+
+  <!-- Navigation Bar -->
+  <header class="site-header" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="brand-logo" id="brand-link">
+        <span class="brand-bracket">[</span>
+        <span class="brand-name">YASHRAJ</span>
+        <span class="brand-bracket">]</span>
+        <span class="brand-cursor"></span>
+      </a>
+
+      <nav class="desktop-nav" id="desktop-menu">
+        <a href="#hero" class="nav-link active" data-nav="hero">Overview</a>
+        <a href="#about" class="nav-link" data-nav="about">About</a>
+        <a href="#learning" class="nav-link" data-nav="learning">Skills & Matrix</a>
+        <a href="#certifications" class="nav-link" data-nav="certifications">Certifications</a>
+        <a href="#projects" class="nav-link" data-nav="projects">Projects</a>
+        <a href="#contact" class="nav-link" data-nav="contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <!-- Audio FX Toggle -->
+        <button id="sfx-toggle" class="icon-btn" title="Toggle UI Sound FX" aria-label="Toggle Sound Effects">
+          <i data-lucide="volume-2" id="sfx-icon"></i>
+          <span class="btn-tooltip">Sound FX: ON</span>
+        </button>
+
+        <!-- GitHub Profile Quick Link -->
+        <a href="https://github.com/Yashraj-jakhar" target="_blank" rel="noopener noreferrer" class="icon-btn" title="GitHub: Yashraj-jakhar" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" class="social-icon-svg">
+            <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+          </svg>
+        </a>
+
+        <!-- LinkedIn Quick Link -->
+        <a href="https://www.linkedin.com/in/yashraj-jakhar" target="_blank" rel="noopener noreferrer" class="icon-btn" title="LinkedIn: yashraj-jakhar" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" class="social-icon-svg">
+            <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+          </svg>
+        </a>
+
+        <!-- Connect CTA Button -->
+        <a href="#contact" class="btn btn-primary btn-sm nav-cta">
+          <span>Let's Talk</span>
+          <i data-lucide="arrow-up-right"></i>
+        </a>
+
+        <!-- Mobile Menu Toggle -->
+        <button class="mobile-toggle" id="mobile-toggle-btn" aria-label="Toggle Menu">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-drawer" id="mobile-drawer">
+    <div class="drawer-header">
+      <div class="brand-logo">
+        <span class="brand-bracket">[</span>
+        <span class="brand-name">YASHRAJ</span>
+        <span class="brand-bracket">]</span>
+      </div>
+      <button class="drawer-close" id="drawer-close-btn" aria-label="Close menu">
+        <i data-lucide="x"></i>
+      </button>
+    </div>
+    <div class="drawer-nav">
+      <a href="#hero" class="drawer-link" data-drawer="hero">
+        <i data-lucide="home"></i> Overview
+      </a>
+      <a href="#about" class="drawer-link" data-drawer="about">
+        <i data-lucide="user"></i> About & Education
+      </a>
+      <a href="#learning" class="drawer-link" data-drawer="learning">
+        <i data-lucide="cpu"></i> Skills & Focus Areas
+      </a>
+      <a href="#certifications" class="drawer-link" data-drawer="certifications">
+        <i data-lucide="award"></i> Certifications
+      </a>
+      <a href="#projects" class="drawer-link" data-drawer="projects">
+        <i data-lucide="layers"></i> Projects & Lab
+      </a>
+      <a href="#contact" class="drawer-link" data-drawer="contact">
+        <i data-lucide="mail"></i> Contact Me
+      </a>
+    </div>
+    <div class="drawer-footer">
+      <p>Connect on socials:</p>
+      <div class="drawer-socials">
+        <a href="https://github.com/Yashraj-jakhar" target="_blank" rel="noopener noreferrer" title="GitHub">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+            <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+          </svg>
+        </a>
+        <a href="https://www.linkedin.com/in/yashraj-jakhar" target="_blank" rel="noopener noreferrer" title="LinkedIn">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+            <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+          </svg>
+        </a>
+        <a href="mailto:yashraj.jakhar01@gmail.com" title="Email"><i data-lucide="mail"></i></a>
+      </div>
+    </div>
+  </div>
+  <div class="drawer-backdrop" id="drawer-backdrop"></div>
+
+  <main class="main-content">
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero-section" id="hero">
+      <div class="container hero-grid">
+        <!-- Hero Text Content -->
+        <div class="hero-content">
+          <div class="status-badge" data-tilt-item>
+            <span class="status-dot"></span>
+            <span class="status-text">2nd Year B.Tech CSE @ GLA University</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="highlight-name">Yashraj</span>
+          </h1>
+
+          <div class="typing-container">
+            <span class="typing-prefix">> </span>
+            <span class="typing-text" id="typing-text"></span>
+            <span class="typing-cursor">|</span>
+          </div>
+
+          <p class="hero-description">
+            I'm a 2nd-year B.Tech CSE student at GLA University, Mathura, exploring 
+            <span class="text-accent">Artificial Intelligence</span>, 
+            <span class="text-accent">Machine Learning</span>, 
+            <span class="text-accent">software development</span>, and 
+            <span class="text-accent">problem solving</span>.
+          </p>
+
+          <!-- Quick Action Buttons -->
+          <div class="hero-actions">
+            <a href="#learning" class="btn btn-primary" id="btn-explore-skills">
+              <i data-lucide="sparkles"></i>
+              <span>Explore Focus Areas</span>
+            </a>
+            <a href="#certifications" class="btn btn-secondary" id="btn-view-azure">
+              <i data-lucide="award"></i>
+              <span>AZ-900 Certified</span>
+            </a>
+            <a href="#terminal-section" class="btn btn-ghost" id="btn-open-terminal">
+              <i data-lucide="terminal"></i>
+              <span>Interactive CLI</span>
+            </a>
+          </div>
+
+          <!-- Quick Info Pill Badges -->
+          <div class="hero-stats-row">
+            <div class="stat-pill" data-tilt-item>
+              <div class="stat-icon-wrapper">
+                <i data-lucide="graduation-cap"></i>
+              </div>
+              <div class="stat-info">
+                <span class="stat-label">Degree</span>
+                <span class="stat-value">B.Tech CSE (AI/ML)</span>
+              </div>
+            </div>
+
+            <div class="stat-pill" data-tilt-item>
+              <div class="stat-icon-wrapper">
+                <i data-lucide="cloud"></i>
+              </div>
+              <div class="stat-info">
+                <span class="stat-label">Certification</span>
+                <span class="stat-value">Azure AZ-900</span>
+              </div>
+            </div>
+
+            <div class="stat-pill" data-tilt-item>
+              <div class="stat-icon-wrapper">
+                <i data-lucide="map-pin"></i>
+              </div>
+              <div class="stat-info">
+                <span class="stat-label">University</span>
+                <span class="stat-value">GLA, Mathura</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Visual Profile Card -->
+        <div class="hero-visual">
+          <div class="profile-card-3d" id="profile-card" data-tilt>
+            <div class="card-glass-glow"></div>
+            
+            <div class="profile-frame">
+              <div class="profile-inner-border">
+                <img src="assets/profile.jpg" alt="Yashraj - AI/ML & CSE Student" class="profile-img" id="profile-photo">
+                
+                <!-- Holographic Corner Accents -->
+                <div class="holo-corner holo-tl"></div>
+                <div class="holo-corner holo-tr"></div>
+                <div class="holo-corner holo-bl"></div>
+                <div class="holo-corner holo-br"></div>
+              </div>
+
+              <!-- Animated Floating Badges (Positioned cleanly outside facial area) -->
+              <div class="floating-badge badge-top-left" data-float="slow">
+                <i data-lucide="brain"></i>
+                <span>AI & ML Enthusiast</span>
+              </div>
+
+              <div class="floating-badge badge-bottom-left" data-float="fast">
+                <i data-lucide="code-2"></i>
+                <span>DSA • Problem Solver</span>
+              </div>
+
+              <div class="floating-badge badge-bottom-right" data-float="medium">
+                <i data-lucide="shield-check"></i>
+                <span>AZ-900 Certified</span>
+              </div>
+            </div>
+
+            <!-- Profile Info Footer inside Card -->
+            <div class="profile-card-footer">
+              <div class="profile-name-tag">
+                <h3>Yashraj</h3>
+                <p>Computer Science & Engineering</p>
+              </div>
+              <div class="profile-social-chips">
+                <a href="https://github.com/Yashraj-jakhar" target="_blank" rel="noopener noreferrer" class="social-chip" title="GitHub: Yashraj-jakhar">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                    <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+                  </svg>
+                </a>
+                <a href="https://www.linkedin.com/in/yashraj-jakhar" target="_blank" rel="noopener noreferrer" class="social-chip" title="LinkedIn: yashraj-jakhar">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                    <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                  </svg>
+                </a>
+                <a href="mailto:yashraj.jakhar01@gmail.com" class="social-chip" title="Email: yashraj.jakhar01@gmail.com">
+                  <i data-lucide="mail"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== INTERACTIVE TERMINAL HUD ==================== -->
+    <section class="terminal-section" id="terminal-section">
+      <div class="container">
+        <div class="section-badge-center">
+          <span class="badge-tag"><i data-lucide="terminal"></i> YashrajOS Terminal</span>
+          <h2 class="section-title">Interactive Command Shell</h2>
+          <p class="section-subtitle">Type commands below or click preset chips to explore my profile dynamically</p>
+        </div>
+
+        <div class="terminal-window" id="terminal-window">
+          <div class="terminal-topbar">
+            <div class="terminal-controls">
+              <span class="t-btn t-close"></span>
+              <span class="t-btn t-min"></span>
+              <span class="t-btn t-max"></span>
+            </div>
+            <div class="terminal-title">
+              <i data-lucide="terminal"></i> yashraj@gla-university: ~ (bash)
+            </div>
+            <div class="terminal-status">
+              <span class="live-indicator"></span> LIVE
+            </div>
+          </div>
+
+          <div class="terminal-body" id="terminal-body">
+            <div class="terminal-line system-msg">
+              <span class="t-cyan">Welcome to Yashraj's Interactive Shell v2.6.0</span>
+            </div>
+            <div class="terminal-line system-msg">
+              <span class="t-dim">Type <span class="t-yellow">'help'</span> to see available commands or click quick action buttons below.</span>
+            </div>
+            <div class="terminal-line">
+              <span class="t-prompt">visitor@yashraj-portfolio:~$ </span>
+              <span class="t-output">cat welcome.txt</span>
+            </div>
+            <div class="terminal-line t-response">
+              "2nd-year B.Tech CSE student @ GLA University, Mathura. Passionate about AI, ML, algorithmic problem-solving & software craftsmanship."
+            </div>
+            <!-- Dynamic terminal outputs will be appended here -->
+          </div>
+
+          <!-- Quick Command Suggestions -->
+          <div class="terminal-command-bar">
+            <span class="cmd-label">Quick Commands:</span>
+            <div class="cmd-chips">
+              <button class="cmd-chip" data-cmd="about">about</button>
+              <button class="cmd-chip" data-cmd="skills">skills</button>
+              <button class="cmd-chip" data-cmd="cert">cert</button>
+              <button class="cmd-chip" data-cmd="vision">vision</button>
+              <button class="cmd-chip" data-cmd="contact">contact</button>
+              <button class="cmd-chip" data-cmd="clear">clear</button>
+            </div>
+          </div>
+
+          <div class="terminal-input-row">
+            <span class="t-prompt">visitor@yashraj-portfolio:~$ </span>
+            <input type="text" id="terminal-input" placeholder="Type a command (e.g. 'help', 'skills', 'cert')..." autocomplete="off" spellcheck="false">
+            <button id="terminal-submit-btn" class="terminal-enter-btn" title="Run command">
+              <i data-lucide="corner-down-left"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT & EDUCATION SECTION ==================== -->
+    <section class="about-section" id="about">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">
+            <i data-lucide="book-open"></i> Academic Foundation
+          </div>
+          <h2 class="section-title">Education & Profile Overview</h2>
+          <p class="section-subtitle">Formal computer science education, specialization details, and student milestones</p>
+        </div>
+
+        <div class="about-grid">
+          <!-- Education Card -->
+          <div class="edu-card glass-panel" data-tilt>
+            <div class="edu-header">
+              <div class="edu-icon-box">
+                <i data-lucide="graduation-cap"></i>
+              </div>
+              <div class="edu-title-group">
+                <span class="edu-badge">Undergraduate Degree</span>
+                <h3 class="edu-degree">B.Tech — Computer Science & Engineering</h3>
+                <h4 class="edu-uni">GLA University, Mathura</h4>
+              </div>
+            </div>
+
+            <p class="edu-description">
+              Enrolled in the comprehensive 4-year undergraduate B.Tech Computer Science & Engineering program with an exclusive focus on Artificial Intelligence, Machine Learning algorithms, and software development foundations.
+            </p>
+
+            <div class="edu-details-grid">
+              <div class="edu-item">
+                <span class="edu-label"><i data-lucide="sparkles"></i> Specialization</span>
+                <span class="edu-val">Artificial Intelligence & Machine Learning</span>
+              </div>
+
+              <div class="edu-item">
+                <span class="edu-label"><i data-lucide="calendar"></i> Current Progress</span>
+                <span class="edu-val">2nd Year (Currently Pursuing)</span>
+              </div>
+
+              <div class="edu-item full-width">
+                <span class="edu-label"><i data-lucide="compass"></i> Key Subjects & Focus</span>
+                <div class="edu-tags">
+                  <span class="tag">AI/ML Foundations</span>
+                  <span class="tag">Programming</span>
+                  <span class="tag">Data Structures & Algorithms</span>
+                  <span class="tag">Software Development</span>
+                  <span class="tag">Object-Oriented Design</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="edu-footer">
+              <div class="edu-status-pill">
+                <span class="pulse-dot"></span>
+                <span>Active Semester: B.Tech 2nd Year</span>
+              </div>
+              <span class="edu-location"><i data-lucide="map-pin"></i> Mathura, Uttar Pradesh</span>
+            </div>
+          </div>
+
+          <!-- Vision & What's Next Card -->
+          <div class="vision-card glass-panel" data-tilt>
+            <div class="vision-header">
+              <div class="vision-icon-box">
+                <i data-lucide="telescope"></i>
+              </div>
+              <div>
+                <span class="vision-badge">What's Next?</span>
+                <h3 class="vision-title">Exploring Possibilities & Future Vision</h3>
+              </div>
+            </div>
+
+            <blockquote class="vision-quote">
+              <i data-lucide="quote" class="quote-icon"></i>
+              <p>
+                "I'm currently exploring different areas of technology while strengthening my foundations in programming, DSA, AI/ML and software development. My goal is to discover the area where I can create the most meaningful impact."
+              </p>
+            </blockquote>
+
+            <div class="vision-pillars">
+              <div class="pillar-item">
+                <div class="pillar-num">01</div>
+                <div class="pillar-text">
+                  <strong>Deep Foundations</strong>
+                  <span>Strengthening core algorithmic logic, computational complexity, and clean code principles.</span>
+                </div>
+              </div>
+              <div class="pillar-item">
+                <div class="pillar-num">02</div>
+                <div class="pillar-text">
+                  <strong>AI/ML Exploration</strong>
+                  <span>Investigating modern machine learning models, search heuristics, and intelligent systems.</span>
+                </div>
+              </div>
+              <div class="pillar-item">
+                <div class="pillar-num">03</div>
+                <div class="pillar-text">
+                  <strong>Practical Engineering</strong>
+                  <span>Bridging theoretical computer science with real-world, user-centric software applications.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CURRENTLY LEARNING & FOCUS AREAS ==================== -->
+    <section class="learning-section" id="learning">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">
+            <i data-lucide="activity"></i> Active Growth
+          </div>
+          <h2 class="section-title">Currently Learning & Focus Areas</h2>
+          <p class="section-subtitle">Active areas of growth and continuous skill building in Computer Science & AI/ML</p>
+        </div>
+
+        <!-- Filter Controls -->
+        <div class="matrix-filter-bar">
+          <button class="filter-btn active" data-filter="all">All Focus Areas</button>
+          <button class="filter-btn" data-filter="practicing">Practicing</button>
+          <button class="filter-btn" data-filter="learning">Learning</button>
+          <button class="filter-btn" data-filter="exploring">Exploring</button>
+        </div>
+
+        <!-- Learning Grid Cards -->
+        <div class="learning-grid">
+          <!-- Card 1: DSA -->
+          <div class="learning-card glass-panel" data-category="practicing" data-tilt>
+            <div class="card-badge-status status-practicing">
+              <span class="pulse-mini"></span> Practicing
+            </div>
+            <div class="card-icon-header">
+              <div class="icon-circle dsa-color">
+                <i data-lucide="binary"></i>
+              </div>
+              <div class="card-title-group">
+                <span class="card-code">DSA</span>
+                <h3 class="card-name">Data Structures & Algorithms</h3>
+              </div>
+            </div>
+            <p class="card-summary">
+              Strengthening problem-solving skills using arrays, linked lists, trees, graphs, and algorithmic logic.
+            </p>
+            <div class="focus-topics">
+              <span class="topic-title"><i data-lucide="target"></i> Focus Topics:</span>
+              <div class="topic-pills">
+                <span class="pill">Arrays</span>
+                <span class="pill">Recursion</span>
+                <span class="pill">Searching & Sorting</span>
+                <span class="pill">Time Complexity</span>
+              </div>
+            </div>
+            <div class="card-progress">
+              <div class="progress-info">
+                <span>Active Daily Practice</span>
+                <span>In Progress</span>
+              </div>
+              <div class="progress-bar-track">
+                <div class="progress-bar-fill fill-dsa" style="width: 80%;"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2: OOPs -->
+          <div class="learning-card glass-panel" data-category="learning" data-tilt>
+            <div class="card-badge-status status-learning">
+              <span class="pulse-mini"></span> Learning
+            </div>
+            <div class="card-icon-header">
+              <div class="icon-circle oops-color">
+                <i data-lucide="boxes"></i>
+              </div>
+              <div class="card-title-group">
+                <span class="card-code">OOPs</span>
+                <h3 class="card-name">Object Oriented Programming</h3>
+              </div>
+            </div>
+            <p class="card-summary">
+              Understanding fundamental design patterns, encapsulation, inheritance, polymorphism, and abstraction.
+            </p>
+            <div class="focus-topics">
+              <span class="topic-title"><i data-lucide="target"></i> Focus Topics:</span>
+              <div class="topic-pills">
+                <span class="pill">Class Hierarchy</span>
+                <span class="pill">Polymorphism</span>
+                <span class="pill">Interfaces</span>
+                <span class="pill">Modular Code</span>
+              </div>
+            </div>
+            <div class="card-progress">
+              <div class="progress-info">
+                <span>Architecture & Principles</span>
+                <span>Active Study</span>
+              </div>
+              <div class="progress-bar-track">
+                <div class="progress-bar-fill fill-oops" style="width: 75%;"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3: AI -->
+          <div class="learning-card glass-panel" data-category="exploring" data-tilt>
+            <div class="card-badge-status status-exploring">
+              <span class="pulse-mini"></span> Exploring
+            </div>
+            <div class="card-icon-header">
+              <div class="icon-circle ai-color">
+                <i data-lucide="bot"></i>
+              </div>
+              <div class="card-title-group">
+                <span class="card-code">AI</span>
+                <h3 class="card-name">Artificial Intelligence</h3>
+              </div>
+            </div>
+            <p class="card-summary">
+              Exploring foundational AI concepts, search strategies, knowledge representation, and intelligent agents.
+            </p>
+            <div class="focus-topics">
+              <span class="topic-title"><i data-lucide="target"></i> Focus Topics:</span>
+              <div class="topic-pills">
+                <span class="pill">Search Algorithms</span>
+                <span class="pill">AI Agents</span>
+                <span class="pill">Heuristics</span>
+              </div>
+            </div>
+            <div class="card-progress">
+              <div class="progress-info">
+                <span>Agent Architecture</span>
+                <span>Exploration</span>
+              </div>
+              <div class="progress-bar-track">
+                <div class="progress-bar-fill fill-ai" style="width: 70%;"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 4: ML -->
+          <div class="learning-card glass-panel" data-category="exploring" data-tilt>
+            <div class="card-badge-status status-exploring">
+              <span class="pulse-mini"></span> Exploring
+            </div>
+            <div class="card-icon-header">
+              <div class="icon-circle ml-color">
+                <i data-lucide="line-chart"></i>
+              </div>
+              <div class="card-title-group">
+                <span class="card-code">ML</span>
+                <h3 class="card-name">Machine Learning</h3>
+              </div>
+            </div>
+            <p class="card-summary">
+              Learning regression models, classification techniques, data preprocessing, and model evaluations.
+            </p>
+            <div class="focus-topics">
+              <span class="topic-title"><i data-lucide="target"></i> Focus Topics:</span>
+              <div class="topic-pills">
+                <span class="pill">Supervised Learning</span>
+                <span class="pill">Feature Engineering</span>
+                <span class="pill">Data Processing</span>
+              </div>
+            </div>
+            <div class="card-progress">
+              <div class="progress-info">
+                <span>Model Pipeline</span>
+                <span>Exploration</span>
+              </div>
+              <div class="progress-bar-track">
+                <div class="progress-bar-fill fill-ml" style="width: 65%;"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 5: Logic -->
+          <div class="learning-card glass-panel" data-category="practicing" data-tilt>
+            <div class="card-badge-status status-practicing">
+              <span class="pulse-mini"></span> Practicing
+            </div>
+            <div class="card-icon-header">
+              <div class="icon-circle logic-color">
+                <i data-lucide="puzzle"></i>
+              </div>
+              <div class="card-title-group">
+                <span class="card-code">Logic</span>
+                <h3 class="card-name">Problem Solving</h3>
+              </div>
+            </div>
+            <p class="card-summary">
+              Building consistent coding habits and logical reasoning through regular practice and analytical exercises.
+            </p>
+            <div class="focus-topics">
+              <span class="topic-title"><i data-lucide="target"></i> Focus Topics:</span>
+              <div class="topic-pills">
+                <span class="pill">Analytical Thinking</span>
+                <span class="pill">Logic Optimization</span>
+                <span class="pill">Edge Cases</span>
+              </div>
+            </div>
+            <div class="card-progress">
+              <div class="progress-info">
+                <span>Algorithmic Logic</span>
+                <span>Active Habit</span>
+              </div>
+              <div class="progress-bar-track">
+                <div class="progress-bar-fill fill-logic" style="width: 85%;"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Live Algorithm Sandbox Widget -->
+        <div class="algo-sandbox-box glass-panel">
+          <div class="sandbox-header">
+            <div class="sandbox-title">
+              <i data-lucide="play-circle"></i>
+              <span>Interactive Algorithm Visualizer (Bubble Sort Demo)</span>
+            </div>
+            <div class="sandbox-controls">
+              <button id="btn-shuffle-algo" class="btn-micro"><i data-lucide="shuffle"></i> Shuffle</button>
+              <button id="btn-run-algo" class="btn-micro btn-micro-accent"><i data-lucide="play"></i> Visualize Sort</button>
+            </div>
+          </div>
+          <div class="sandbox-bars" id="algo-bars-container">
+            <!-- Dynamically generated bars -->
+          </div>
+          <div class="sandbox-status" id="algo-status-text">
+            Status: Ready to visualize. Click 'Visualize Sort' to see algorithm comparisons in real-time.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CERTIFICATIONS SECTION ==================== -->
+    <section class="certifications-section" id="certifications">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">
+            <i data-lucide="award"></i> Official Credentials
+          </div>
+          <h2 class="section-title">Certifications & Validated Skills</h2>
+          <p class="section-subtitle">Industry-recognized cloud computing credential issued by Microsoft</p>
+        </div>
+
+        <div class="cert-showcase-card glass-panel" data-tilt>
+          <div class="cert-grid">
+            <!-- Left: Certificate Visual Card -->
+            <div class="cert-visual-col">
+              <div class="cert-frame-preview" id="cert-preview-trigger">
+                <div class="cert-azure-badge">
+                  <div class="ms-logo-grid">
+                    <span class="sq sq-red"></span>
+                    <span class="sq sq-green"></span>
+                    <span class="sq sq-blue"></span>
+                    <span class="sq sq-yellow"></span>
+                  </div>
+                  <span class="ms-brand">Microsoft</span>
+                </div>
+
+                <div class="cert-card-inner">
+                  <div class="cert-seal">
+                    <i data-lucide="shield-check"></i>
+                  </div>
+                  <h3 class="cert-main-title">Microsoft Certified</h3>
+                  <h4 class="cert-sub-title">Azure Fundamentals</h4>
+                  <p class="cert-recipient-name">Yashraj</p>
+                  
+                  <div class="cert-meta-row">
+                    <div class="meta-item">
+                      <span class="meta-lbl">Date Issued</span>
+                      <span class="meta-val">May 21, 2026</span>
+                    </div>
+                    <div class="meta-item">
+                      <span class="meta-lbl">Verification ID</span>
+                      <span class="meta-val code-font">w9MG6-H9dR</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="cert-hover-overlay">
+                  <i data-lucide="maximize-2"></i>
+                  <span>Click to Inspect Full Certificate</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right: Certificate Details -->
+            <div class="cert-info-col">
+              <div class="cert-meta-badge">
+                <i data-lucide="check-circle-2"></i> Verified Microsoft Credential
+              </div>
+
+              <h3 class="cert-title-large">Microsoft Certified: Azure Fundamentals (AZ-900)</h3>
+              <p class="cert-description">
+                Validates foundational knowledge of cloud concepts, Microsoft Azure core services, security, privacy, compliance, trust, and Azure pricing and support models.
+              </p>
+
+              <div class="cert-highlights-list">
+                <div class="highlight-point">
+                  <i data-lucide="check"></i>
+                  <span><strong>Cloud Computing Concepts:</strong> IaaS, PaaS, SaaS, Public, Private & Hybrid Cloud architectures.</span>
+                </div>
+                <div class="highlight-point">
+                  <i data-lucide="check"></i>
+                  <span><strong>Core Azure Services:</strong> Azure Compute, Virtual Machines, Blob Storage, Azure SQL & Networking.</span>
+                </div>
+                <div class="highlight-point">
+                  <i data-lucide="check"></i>
+                  <span><strong>Security & Governance:</strong> Microsoft Defender, Key Vault, Azure Policy & Role-Based Access Control (RBAC).</span>
+                </div>
+                <div class="highlight-point">
+                  <i data-lucide="check"></i>
+                  <span><strong>Verification Code:</strong> <code>w9MG6-H9dR</code> issued via Certiport / Microsoft.</span>
+                </div>
+              </div>
+
+              <div class="cert-actions">
+                <button class="btn btn-primary" id="btn-open-cert-modal">
+                  <i data-lucide="file-text"></i>
+                  <span>View Official Certificate</span>
+                </button>
+                <a href="https://verify.certiport.com" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                  <i data-lucide="external-link"></i>
+                  <span>Verify on Certiport</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PROJECTS & INNOVATION LAB ==================== -->
+    <section class="projects-section" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">
+            <i data-lucide="layers"></i> Hands-on Engineering
+          </div>
+          <h2 class="section-title">Projects & Innovation Lab</h2>
+          <p class="section-subtitle">Building practical solutions through code & continuous learning</p>
+        </div>
+
+        <div class="projects-intro-banner glass-panel">
+          <div class="banner-icon"><i data-lucide="hammer"></i></div>
+          <div class="banner-text">
+            <h4>Projects are currently in progress</h4>
+            <p>
+              I'm actively building my technical foundation in DSA, Web Development, and AI/ML to create meaningful, high-quality projects. New projects will be added here as I build and deploy them.
+            </p>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project Card 1: AI/ML Sandbox -->
+          <div class="project-card glass-panel" data-tilt>
+            <div class="project-img-holder">
+              <div class="project-mesh-visual bg-gradient-ai">
+                <i data-lucide="brain" class="proj-bg-icon"></i>
+                <div class="project-tag-float">In Progress • AI/ML</div>
+              </div>
+            </div>
+            <div class="project-content">
+              <div class="project-category">Machine Learning & Neural Architectures</div>
+              <h3 class="project-title">NeuralFlow AI Explorer</h3>
+              <p class="project-desc">
+                An exploratory machine learning playground focusing on regression modeling, supervised classification, and heuristic search visualizers.
+              </p>
+              <div class="project-tech-stack">
+                <span class="tech-chip">Python</span>
+                <span class="tech-chip">NumPy</span>
+                <span class="tech-chip">Scikit-Learn</span>
+                <span class="tech-chip">AI Search</span>
+              </div>
+              <div class="project-footer">
+                <span class="status-indicator-progress"><span class="dot"></span> Crafting Algorithms</span>
+                <a href="https://github.com/Yashraj-jakhar" target="_blank" rel="noopener noreferrer" class="proj-link-btn" title="View GitHub: Yashraj-jakhar">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                    <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project Card 2: DSA Visualizer -->
+          <div class="project-card glass-panel" data-tilt>
+            <div class="project-img-holder">
+              <div class="project-mesh-visual bg-gradient-dsa">
+                <i data-lucide="git-merge" class="proj-bg-icon"></i>
+                <div class="project-tag-float">In Progress • DSA</div>
+              </div>
+            </div>
+            <div class="project-content">
+              <div class="project-category">Algorithms & Data Structures</div>
+              <h3 class="project-title">AlgoMatrix DSA Suite</h3>
+              <p class="project-desc">
+                Interactive tool for step-by-step recursion visualization, sorting performance benchmarks, and binary tree traversals.
+              </p>
+              <div class="project-tech-stack">
+                <span class="tech-chip">JavaScript</span>
+                <span class="tech-chip">Data Structures</span>
+                <span class="tech-chip">OOPs</span>
+                <span class="tech-chip">Algorithms</span>
+              </div>
+              <div class="project-footer">
+                <span class="status-indicator-progress"><span class="dot"></span> Active Development</span>
+                <a href="https://github.com/Yashraj-jakhar" target="_blank" rel="noopener noreferrer" class="proj-link-btn" title="View GitHub: Yashraj-jakhar">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                    <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project Card 3: Upcoming Showcase -->
+          <div class="project-card glass-panel project-showcase-future" data-tilt>
+            <div class="project-img-holder">
+              <div class="project-mesh-visual bg-gradient-future">
+                <i data-lucide="sparkles" class="proj-bg-icon"></i>
+                <div class="project-tag-float">Upcoming Showcase</div>
+              </div>
+            </div>
+            <div class="project-content">
+              <div class="project-category">Full Stack & Cloud</div>
+              <h3 class="project-title">Your Next Project Could Appear Here</h3>
+              <p class="project-desc">
+                Currently crafting algorithms, exploring Machine Learning datasets, and designing responsive cloud-ready web applications.
+              </p>
+              <div class="project-tech-stack">
+                <span class="tech-chip">Azure Cloud</span>
+                <span class="tech-chip">Modern Web</span>
+                <span class="tech-chip">AI Integration</span>
+              </div>
+              <div class="project-footer">
+                <span class="status-indicator-future"><span class="dot"></span> Open to Collaboration</span>
+                <a href="#contact" class="proj-link-btn" title="Propose Collaboration">
+                  <i data-lucide="arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT & MESSAGE FORM ==================== -->
+    <section class="contact-section" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">
+            <i data-lucide="send"></i> Get In Touch
+          </div>
+          <h2 class="section-title">Send a Message</h2>
+          <p class="section-subtitle">Fill out the form below to reach out directly for collaborations or discussions</p>
+        </div>
+
+        <div class="contact-layout">
+          <!-- Left: Contact Details Cards -->
+          <div class="contact-info-cards">
+            <div class="info-card glass-panel" data-tilt>
+              <div class="info-icon">
+                <i data-lucide="mail"></i>
+              </div>
+              <div class="info-text">
+                <span class="info-label">Direct Email</span>
+                <a href="mailto:yashraj.jakhar01@gmail.com" class="info-link">yashraj.jakhar01@gmail.com</a>
+              </div>
+              <button class="copy-btn" data-copy="yashraj.jakhar01@gmail.com" title="Copy email">
+                <i data-lucide="copy"></i>
+              </button>
+            </div>
+
+            <div class="info-card glass-panel" data-tilt>
+              <div class="info-icon linkedin-bg">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                </svg>
+              </div>
+              <div class="info-text">
+                <span class="info-label">LinkedIn Profile</span>
+                <a href="https://www.linkedin.com/in/yashraj-jakhar" target="_blank" rel="noopener noreferrer" class="info-link">yashraj-jakhar</a>
+              </div>
+              <a href="https://www.linkedin.com/in/yashraj-jakhar" target="_blank" rel="noopener noreferrer" class="external-icon-btn" title="Open LinkedIn">
+                <i data-lucide="arrow-up-right"></i>
+              </a>
+            </div>
+
+            <div class="info-card glass-panel" data-tilt>
+              <div class="info-icon github-bg">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+                  <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+                </svg>
+              </div>
+              <div class="info-text">
+                <span class="info-label">GitHub Repository</span>
+                <a href="https://github.com/Yashraj-jakhar" target="_blank" rel="noopener noreferrer" class="info-link">Yashraj-jakhar</a>
+              </div>
+              <a href="https://github.com/Yashraj-jakhar" target="_blank" rel="noopener noreferrer" class="external-icon-btn" title="Open GitHub">
+                <i data-lucide="arrow-up-right"></i>
+              </a>
+            </div>
+
+            <div class="info-card glass-panel location-card" data-tilt>
+              <div class="info-icon location-bg">
+                <i data-lucide="map-pin"></i>
+              </div>
+              <div class="info-text">
+                <span class="info-label">Campus Location</span>
+                <span class="info-value">GLA University, Mathura, India</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Interactive Contact Form -->
+          <div class="contact-form-wrapper glass-panel">
+            <form id="portfolio-contact-form" class="contact-form" novalidate>
+              <div class="form-header">
+                <h3>Send Direct Message</h3>
+                <p>Have an idea, project, or opportunity? Drop a note below.</p>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="contact-name">Your Name <span class="required">*</span></label>
+                  <div class="input-wrapper">
+                    <i data-lucide="user" class="input-icon"></i>
+                    <input type="text" id="contact-name" name="name" placeholder="John Doe" required>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="contact-email">Your Email <span class="required">*</span></label>
+                  <div class="input-wrapper">
+                    <i data-lucide="mail" class="input-icon"></i>
+                    <input type="email" id="contact-email" name="email" placeholder="john@example.com" required>
+                  </div>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-subject">Subject <span class="required">*</span></label>
+                <div class="input-wrapper">
+                  <i data-lucide="tag" class="input-icon"></i>
+                  <input type="text" id="contact-subject" name="subject" placeholder="Project Inquiry / Collaboration / Hello" required>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message">Message <span class="required">*</span></label>
+                <div class="input-wrapper textarea-wrapper">
+                  <i data-lucide="message-square" class="input-icon textarea-icon"></i>
+                  <textarea id="contact-message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+                </div>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block submit-btn" id="submit-btn">
+                <span class="btn-text">Send Message</span>
+                <i data-lucide="send" class="btn-icon"></i>
+              </button>
+
+              <div class="form-feedback" id="form-feedback"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <a href="#hero" class="brand-logo">
+          <span class="brand-bracket">[</span>
+          <span class="brand-name">YASHRAJ</span>
+          <span class="brand-bracket">]</span>
+        </a>
+        <p class="footer-tagline">
+          Computer Science Student • AI & ML Enthusiast • Developer
+        </p>
+      </div>
+
+      <div class="footer-nav">
+        <a href="#hero">Overview</a>
+        <a href="#about">About</a>
+        <a href="#learning">Skills</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="footer-socials">
+        <a href="https://github.com/Yashraj-jakhar" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+            <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+          </svg>
+        </a>
+        <a href="https://www.linkedin.com/in/yashraj-jakhar" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+            <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+          </svg>
+        </a>
+        <a href="mailto:yashraj.jakhar01@gmail.com" aria-label="Email" title="Email"><i data-lucide="mail"></i></a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-flex">
+        <p class="copyright">
+          © 2026 Yashraj. Built with curiosity, code & continuous learning.
+        </p>
+        <a href="#hero" class="back-to-top" id="back-to-top" title="Back to Top">
+          <span>Back to Top</span>
+          <i data-lucide="arrow-up"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== CERTIFICATE MODAL ==================== -->
+  <div class="modal-overlay" id="cert-modal">
+    <div class="modal-card">
+      <div class="modal-topbar">
+        <div class="modal-title-wrap">
+          <i data-lucide="award"></i>
+          <span>Microsoft Certified: Azure Fundamentals (AZ-900)</span>
+        </div>
+        <button class="modal-close-btn" id="modal-close-btn" aria-label="Close modal">
+          <i data-lucide="x"></i>
+        </button>
+      </div>
+
+      <div class="modal-content-area">
+        <!-- SVG Rendered Microsoft Certificate High-Fidelity Replica -->
+        <div class="official-cert-render" id="official-cert-render">
+          <div class="cert-canvas-frame">
+            <div class="cert-top-row">
+              <div class="cert-heading-block">
+                <div class="cert-ms-title">Microsoft Certified</div>
+                <div class="cert-ms-subtitle">Azure Fundamentals</div>
+              </div>
+            </div>
+
+            <div class="cert-recipient-block">
+              <div class="cert-pre-text">has successfully completed the requirements of</div>
+              <div class="cert-user-name">Yashraj</div>
+              <div class="cert-program-name">Azure Fundamentals</div>
+            </div>
+
+            <div class="cert-bottom-row">
+              <div class="cert-meta-group">
+                <div class="cert-issue-date">Date Issued: May 21, 2026</div>
+                <div class="cert-ms-logo-inline">
+                  <div class="ms-grid-mini">
+                    <span class="sq sq-red"></span>
+                    <span class="sq sq-green"></span>
+                    <span class="sq sq-blue"></span>
+                    <span class="sq sq-yellow"></span>
+                  </div>
+                  <span>Microsoft</span>
+                </div>
+              </div>
+
+              <div class="cert-signatory-group">
+                <div class="cert-signature-svg">
+                  <svg viewBox="0 0 150 40" class="sig-path">
+                    <path d="M 10 30 Q 30 5, 50 25 T 90 15 T 130 20" fill="transparent" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+                  </svg>
+                </div>
+                <div class="cert-sig-name">Satya Nadella</div>
+                <div class="cert-sig-title">Chief Executive Officer</div>
+              </div>
+
+              <div class="cert-badge-stamp">
+                <div class="stamp-inner">
+                  <div class="stamp-ms">Microsoft</div>
+                  <div class="stamp-cert">CERTIFIED</div>
+                  <div class="stamp-fund">FUNDAMENTALS</div>
+                  <div class="stamp-star">★</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="cert-footer-code">
+              verify.certiport.com: <strong>w9MG6-H9dR</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="modal-cert-actions">
+          <a href="assets/azure_certificate.pdf" target="_blank" class="btn btn-secondary">
+            <i data-lucide="file-down"></i> Open Original PDF
+          </a>
+          <a href="https://verify.certiport.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            <i data-lucide="external-link"></i> Verify at Certiport (w9MG6-H9dR)
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div id="toast-container" class="toast-container"></div>
+
+  <!-- Main JavaScript File -->
+  <script src="script.js"></script>
+</body>
+</html>
